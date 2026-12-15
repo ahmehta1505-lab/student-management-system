@@ -1,26 +1,69 @@
 # Student Management System
 
-A beginner-friendly Student Management System built using PHP, MySQL, HTML and CSS.
+A simple web-based Student Management System developed using PHP and MySQL. This project helps manage student records easily.
 
 ## Features
-- Add student details
-- View student records
-- Update student information
+
+- Add new student records
+- View all students
+- Edit student details
 - Delete student records
+- Search students by name or email
+- Simple and user-friendly interface
 
 ## Technologies Used
-- PHP
-- MySQL
-- HTML
-- CSS
-- XAMPP
 
-## How to Run
-1. Install XAMPP.
+- **Frontend:** HTML, CSS
+- **Backend:** PHP
+- **Database:** MySQL
+- **Local Server:** XAMPP
+- **Code Editor:** Visual Studio Code
+
+## Project Structure
+
+```text
+student-management-system/
+│
+├── index.php
+├── add.php
+├── view.php
+├── edit.php
+├── delete.php
+├── search.php
+│
+├── css/
+│   └── style.css
+│
+└── includes/
+    └── db.php
+```
+
+## How to Run the Project
+
+1. Install and open XAMPP.
 2. Start Apache and MySQL.
-3. Place the project folder inside htdocs.
-4. Create the database named `student_db`.
-5. Open http://localhost/student-management-system/
+3. Copy the project folder into the `htdocs` directory.
+4. Open phpMyAdmin.
+5. Create a database named `student_management`.
+6. Create a table named `students` with these columns:
+
+| Column | Type |
+|---|---|
+| id | INT, Primary Key, Auto Increment |
+| Name | VARCHAR(100) |
+| Email | VARCHAR(100) |
+| Phone | VARCHAR(20) |
+| Course | VARCHAR(100) |
+
+7. Check the database connection settings in `includes/db.php`.
+8. Open your browser and visit:
+
+`http://localhost/student-management-system/`
 
 ## Author
-Astha Mehta
+
+Created as a beginner-level Computer Engineering project.
+
+## Purpose
+
+This project was developed to understand PHP, MySQL database connectivity, and CRUD operations (Create, Read, Update, Delete).
