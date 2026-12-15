@@ -70,3 +70,7 @@ This project was developed as part of my learning journey in web development usi
 ## Purpose
 
 This project was developed to understand PHP, MySQL database connectivity, and CRUD operations (Create, Read, Update, Delete).
+## Project Screenshot
+
+![Student Management System](home-page.png)
+
