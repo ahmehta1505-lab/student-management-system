@@ -62,7 +62,10 @@ student-management-system/
 
 ## Author
 
-Created as a beginner-level Computer Engineering project.
+**Astha Mehta**  
+Computer Engineering Student
+
+This project was developed as part of my learning journey in web development using PHP and MySQL.
 
 ## Purpose
 
